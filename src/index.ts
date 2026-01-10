@@ -10,7 +10,7 @@ import { hianimeRouter } from "./routes/hianime.js";
 import { Hono } from "hono";
 import { logger } from "hono/logger";
 
-import pkgJson from "../package.json" with { type: "json" };
+import pkgJson from "../package.json";
 import { errorHandler, notFoundHandler } from "./config/errorHandler.js";
 import type { AniwatchAPIVariables, Bindings } from "./config/variables.js";
 import { AniwatchAPICache } from "./config/cache.js";
