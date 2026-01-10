@@ -1,0 +1,10 @@
+#!/bin/sh
+# Relaxed commit message check
+if ! head -1 "$1" | grep -qE ".{1,}"; then
+  echo "Aborting commit. Your commit message is empty." >&2
+  exit 1
+fi
+if ! head -1 "$1" | grep -qE "^.{1,100}$"; then
+  echo "Aborting commit. Your commit message is too long (max 100 chars)." >&2
+  exit 1
+fi

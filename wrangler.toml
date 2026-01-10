@@ -1,0 +1,25 @@
+name = "aniwatch-api"
+main = "src/index.ts"
+compatibility_date = "2026-01-10"
+compatibility_flags = [ "nodejs_compat" ]
+
+[vars]
+# Domain/Hostname where the API is hosted (Optional)
+# ANIWATCH_API_HOSTNAME = "your-worker.workers.dev"
+
+# Cache Configuration (Optional)
+ANIWATCH_API_S_MAXAGE = "60"
+ANIWATCH_API_STALE_WHILE_REVALIDATE = "30"
+
+# Rate Limiting (Optional)
+ANIWATCH_API_WINDOW_MS = "3600000"
+ANIWATCH_API_MAX_REQS = "60"
+
+# Deployment Environment
+ANIWATCH_API_DEPLOYMENT_ENV = "nodejs"
+
+# Note: For sensitive credentials like Redis, use `wrangler secret put` 
+# or add them to your Cloudflare Dashboard Environment Variables.
+# UPSTASH_REDIS_REST_URL = ""
+# UPSTASH_REDIS_REST_TOKEN = ""
+# ANIWATCH_API_REDIS_CONN_URL = ""
